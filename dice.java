@@ -2,8 +2,9 @@ import java.util.Scanner;
 
 public class JavaCraps {
     public static void main(String[] args) {
-        // TODO 1: Object Creation Darsh
         
+        // TODO 1: Object Creation (Aakarsh Mon)
+        // Instantiate a new Scanner object named 'input' to read from System.in
         Scanner input = new Scanner(System.in);
         
         boolean keepPlaying = true;
@@ -15,17 +16,17 @@ public class JavaCraps {
             System.out.println("Press Enter to roll the Come Out roll...");
             input.nextLine();
             
-            // TODO 2: Static Math Class Darsh 
+            // TODO 2: Static Math Class (Aakarsh Tues)
             // Use Math.random() to simulate rolling two 6-sided dice.
             // Remember Math.random() returns a double from 0.0 to 0.999... 
             // You must cast it to an (int) and shift the range to 1-6.
-            int die1 = (int)(Math.random() * 6) + 1;
-            int die2 = (int)(Math.random() * 6) + 1;
-            int comeOutRoll = die1 + die2;
+             // Darsh Day 2
+            int comeOutRoll = ((int)(Math.random() * 6) + 1) + ((int)(Math.random() * 6) + 1);
             System.out.println("You rolled a " + comeOutRoll);
             
-            // TODO 3: If / Else If Statements Darsh
+            // TODO 3: If / Else If Statements
             // Write the logic to check for a Pass (7 or 11) or a Crap (2, 3, or 12)
+           
             if (comeOutRoll == 7 || comeOutRoll == 11) {
                 System.out.println("Pass! You win the come out roll!");
             } 
@@ -43,13 +44,13 @@ public class JavaCraps {
                 // Write a while loop condition that continues rolling as long as:
                 // currentRoll is NOT the point AND currentRoll is NOT 7.
                 // HINT: Use De Morgan's Law format: !(a || b) instead of (!a && !b)
-                boolean dcondition = ??;//Treat this as an if statement
-                while (dcondition) {
+                // Darsh Day 3
+                while (!(currentRoll == point || currentRoll == 7)) {
                     System.out.println("Press Enter to roll for the point...");
                     input.nextLine(); 
                     
-                    die1 = (int)(Math.random() * 6) + 1;
-                    die2 = (int)(Math.random() * 6) + 1;
+                    int die1 = (int)(Math.random() * 6) + 1;
+                    int die2 = (int)(Math.random() * 6) + 1;
                     currentRoll = die1 + die2;
                     
                     System.out.println("You rolled a " + currentRoll);
@@ -69,9 +70,11 @@ public class JavaCraps {
             // TODO 5: String .equals() method
             // We cannot use == to compare Strings in Java because they are Objects.
             // Update the condition below to check if 'response' equals "yes".
-            if (missingSomthinghere) {
+            // Aakarsh (Wed)
+            if (response.equals("yes")) {
                 keepPlaying = true;
-            } else {
+            }
+            else {
                 keepPlaying = false;
                 System.out.println("Thanks for playing!");
             }
@@ -80,3 +83,4 @@ public class JavaCraps {
         input.close();
     }
 }
+
